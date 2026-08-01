@@ -4,6 +4,8 @@
 
 Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences
 
+Institute of Automation, Chinese Academy of Sciences
+
 ---
 
 :rocket:  :rocket:  :rocket: **News**:
