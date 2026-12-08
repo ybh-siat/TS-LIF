@@ -1,4 +1,4 @@
-# Resolving the Timestep Scaling Paradox in Spiking Neural Networks with a Timestep-Scalable Neuron Model
+# Resolving the Timestep Scaling Paradox in Spiking Neural Networks with a Timestep-Scalable Neuron Model (ICML 2026)
 
 [Binghao Ye](https://scholar.google.hk/citations?user=ZQLwkfAAAAAJ), [Wenjuan Li](), [Dengfeng Xue](), [Bing Li](https://scholar.google.hk/citations?user=tddnkNYAAAAJ), [Weiming Hu](https://scholar.google.hk/citations?user=Wl4tl4QAAAAJ), [Dong Liang](https://scholar.google.hk/citations?user=3cAJWoIAAAAJ), and [Kun Shang](https://scholar.google.hk/citations?user=N3ZIPaoAAAAJ)
 
